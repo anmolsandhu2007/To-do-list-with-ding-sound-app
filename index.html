@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo + Ding</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <div class="main-div">
+      <div class="branding">
+        <div class="logo-circle">DT</div>
+        <span class="brand-name">Ding Tasks</span>
+      </div>
+      <div class="action-btn">
+        <button class="icon-btn add-btn">
+          <span class="icon-symbol">+</span>
+          <span>Create</span>
+        </button>
+      </div>
+      <div class="remove-btn">
+        <button class="icon-btn delete-btn">
+          <span class="icon-symbol">🗑</span>
+          <span>Delete All</span>
+        </button>
+      </div>
+    </div>
+</header>
+
+  
+  <main class="main-cont">
+  
+    <section class="add-task-content">
+      <textarea
+        class="task-text"
+        placeholder="Write your task of the day~"
+      ></textarea>
+      <button class="arrow-btn arrow-icon" title="Add task">
+        →
+      </button>
+    </section>
+
+  
+    <section class="ticket-cont">
+   
+    </section>
+  </main>
+
+
+  <audio id="ding-sound" src="ding.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

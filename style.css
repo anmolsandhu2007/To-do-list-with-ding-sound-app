@@ -1,0 +1,196 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f5e9d3;
+  color: #222;
+}
+
+
+header {
+  background: #4169e1;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+}
+
+.main-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  color: #4169e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.brand-name {
+  font-weight: 600;
+}
+
+.action-btn,
+.remove-btn {
+  display: flex;
+  align-items: center;
+}
+
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.icon-symbol {
+  font-size: 1rem;
+}
+
+.main-cont {
+  display: flex;
+  gap: 2rem;
+  padding: 1.5rem;
+  min-height: calc(100vh - 60px);
+}
+
+
+.add-task-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.task-text {
+  width: 100%;
+  min-height: 160px;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-size: 0.95rem;
+}
+
+
+.arrow-btn {
+  align-self: flex-end;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #4169e1;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow-btn:hover {
+  background: #2f4cb5;
+}
+
+
+.ticket-cont {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+
+.ticket-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+
+.task-box {
+  flex: 1;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+  background: #fffaf0;
+  border: 1px solid #e0d4b8;
+  font-size: 0.9rem;
+}
+
+
+.status-box,
+.ticket-no {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.status-box {
+  border: 2px solid #ccc;
+  cursor: pointer;
+  background: #f5e9d3;
+}
+
+.status-box.done {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+
+
+.ticket-no {
+  background: #4169e1;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+
+.ticket-row.done .task-box {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+
+@media (max-width: 768px) {
+  .main-cont {
+    flex-direction: column;
+  }
+
+  .ticket-row {
+    justify-content: space-between;
+  }
+}
